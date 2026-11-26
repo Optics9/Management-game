@@ -26,11 +26,14 @@ plans: NPC visitors plus your own fleet. Tone: gritty frontier.
 | World scope | A handful (5-10) of simulated neighbour stations and mining sites with their own stock; visitors travel between them |
 | Factions | 4: Corporate conglomerate, Frontier settlers/miners' guild, Military/patrol authority, Smugglers/pirate syndicate |
 | Faction relations | Per-faction reputation with trade-offs: favouring one costs standing with its rivals; standing affects prices, traffic and access |
+| Station building | Free-form modular building around a core; layout affects traffic flow and ship paths |
+| Modules (v1) | Docking bays (small/medium/large), storage/warehouses, production (refinery, factory, hydroponics), utilities (power, life support, repair dock, fuel depot) |
+| Failure model | Wear, breakdowns and repair crews: modules degrade and need maintenance capacity |
 
 ## Open steps (to be decided in order)
 1. ~~Visual foundation~~ (decided above)
 2. ~~Control model~~ (decided above)
 3. ~~Economy~~ (decided above; exact goods list and faction needs still to define)
-4. Station modules and infrastructure
+4. ~~Station modules and infrastructure~~ (decided above)
 5. Player fleet and logistics
 6. Progression, events, factions
