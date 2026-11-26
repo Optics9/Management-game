@@ -24,11 +24,13 @@ plans: NPC visitors plus your own fleet. Tone: gritty frontier.
 | Goods | ~12 goods in 3 tiers: raw -> processed -> manufactured |
 | Price model | Faction-driven: faction needs, wars and embargoes are the main price drivers; local stock is a secondary factor |
 | World scope | A handful (5-10) of simulated neighbour stations and mining sites with their own stock; visitors travel between them |
+| Factions | 4: Corporate conglomerate, Frontier settlers/miners' guild, Military/patrol authority, Smugglers/pirate syndicate |
+| Faction relations | Per-faction reputation with trade-offs: favouring one costs standing with its rivals; standing affects prices, traffic and access |
 
 ## Open steps (to be decided in order)
 1. ~~Visual foundation~~ (decided above)
 2. ~~Control model~~ (decided above)
-3. ~~Economy~~ (decided above; exact goods list and faction roster still to define)
+3. ~~Economy~~ (decided above; exact goods list and faction needs still to define)
 4. Station modules and infrastructure
 5. Player fleet and logistics
 6. Progression, events, factions
