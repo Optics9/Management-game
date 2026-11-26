@@ -18,10 +18,13 @@ plans: NPC visitors plus your own fleet. Tone: gritty frontier.
 | Camera | Pan and zoom over one continuous map, from sector down to a single docking bay |
 | Control model | Policies and plans that ships follow, plus direct orders |
 | Ships | NPC visitors and the player's own fleet |
+| Outpost policies | Dock fees/tariffs, buy/sell orders with price limits, docking priority rules, stock targets/reserves (all four; phased in, fees and orders first) |
+| Own fleet | Standing routes/roles that repeat automatically, with manual override via one-off orders |
+| NPC ships | Policies only; no direct orders to NPCs |
 
 ## Open steps (to be decided in order)
 1. ~~Visual foundation~~ (decided above)
-2. Control model detail: what policies exist, what direct orders look like
+2. ~~Control model~~ (decided above)
 3. Economy: goods list, price model
 4. Station modules and infrastructure
 5. Player fleet and logistics
