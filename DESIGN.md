@@ -29,11 +29,14 @@ plans: NPC visitors plus your own fleet. Tone: gritty frontier.
 | Station building | Free-form modular building around a core; layout affects traffic flow and ship paths |
 | Modules (v1) | Docking bays (small/medium/large), storage/warehouses, production (refinery, factory, hydroponics), utilities (power, life support, repair dock, fuel depot) |
 | Failure model | Wear, breakdowns and repair crews: modules degrade and need maintenance capacity |
+| Fleet roles | All of: hauler, miner/harvester, escort/patrol, tug/repair/utility. A large catalogue of ship hulls, each with different slot types and counts (cargo, weapons, mining, utility, etc.), so ships suit different jobs (e.g. cargo-heavy hulls for hauling, weapon-heavy hulls for security). Any hull can be fitted for any job, but relevant slots make it better |
+| Fleet acquisition | Buy hulls and refit modules; building ships at your own shipyard is also supported but very expensive (late game). Rare, unique modules can be found (discovery mechanic still to define) |
+| Crews | None modelled; ships need fuel and maintenance only |
 
 ## Open steps (to be decided in order)
 1. ~~Visual foundation~~ (decided above)
 2. ~~Control model~~ (decided above)
 3. ~~Economy~~ (decided above; exact goods list and faction needs still to define)
 4. ~~Station modules and infrastructure~~ (decided above)
-5. Player fleet and logistics
+5. ~~Player fleet and logistics~~ (decided above; module-discovery mechanic still to define)
 6. Progression, events, factions
