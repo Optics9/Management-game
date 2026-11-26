@@ -21,11 +21,14 @@ plans: NPC visitors plus your own fleet. Tone: gritty frontier.
 | Outpost policies | Dock fees/tariffs, buy/sell orders with price limits, docking priority rules, stock targets/reserves (all four; phased in, fees and orders first) |
 | Own fleet | Standing routes/roles that repeat automatically, with manual override via one-off orders |
 | NPC ships | Policies only; no direct orders to NPCs |
+| Goods | ~12 goods in 3 tiers: raw -> processed -> manufactured |
+| Price model | Faction-driven: faction needs, wars and embargoes are the main price drivers; local stock is a secondary factor |
+| World scope | A handful (5-10) of simulated neighbour stations and mining sites with their own stock; visitors travel between them |
 
 ## Open steps (to be decided in order)
 1. ~~Visual foundation~~ (decided above)
 2. ~~Control model~~ (decided above)
-3. Economy: goods list, price model
+3. ~~Economy~~ (decided above; exact goods list and faction roster still to define)
 4. Station modules and infrastructure
 5. Player fleet and logistics
 6. Progression, events, factions
