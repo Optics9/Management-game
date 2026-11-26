@@ -32,6 +32,9 @@ plans: NPC visitors plus your own fleet. Tone: gritty frontier.
 | Fleet roles | All of: hauler, miner/harvester, escort/patrol, tug/repair/utility. A large catalogue of ship hulls, each with different slot types and counts (cargo, weapons, mining, utility, etc.), so ships suit different jobs (e.g. cargo-heavy hulls for hauling, weapon-heavy hulls for security). Any hull can be fitted for any job, but relevant slots make it better |
 | Fleet acquisition | Buy hulls and refit modules; building ships at your own shipyard is also supported but very expensive (late game). Rare, unique modules can be found (discovery mechanic still to define) |
 | Crews | None modelled; ships need fuel and maintenance only |
+| Rare modules | Found via exploration missions (risky, can fail) and blueprint research (recover fragments, research in a lab module) |
+| Progression | Campaign and sandbox together: an optional story/mission spine, but the player can ignore it and play freely; outpost grows through tiers |
+| Difficulty | Selectable at game start (punishment level, including whether bankruptcy is final) |
 
 ## Open steps (to be decided in order)
 1. ~~Visual foundation~~ (decided above)
@@ -39,4 +42,12 @@ plans: NPC visitors plus your own fleet. Tone: gritty frontier.
 3. ~~Economy~~ (decided above; exact goods list and faction needs still to define)
 4. ~~Station modules and infrastructure~~ (decided above)
 5. ~~Player fleet and logistics~~ (decided above; module-discovery mechanic still to define)
-6. Progression, events, factions
+6. ~~Progression, events, factions~~ (decided above; campaign content and event list still to write)
+
+## Next: build
+Planning is complete at the headline level. Suggested build order:
+1. M1: Vite + TypeScript scaffold, fixed-tick sim, pan/zoom canvas, one station with a few bays, ships that arrive, dock, trade and leave.
+2. M2: Goods, factions-driven prices, neighbour stations.
+3. M3: Modular building, policies, P&L.
+4. M4: Own fleet, slots and refits, wear and repair.
+5. M5: Exploration, blueprint research, campaign layer, difficulty settings.
