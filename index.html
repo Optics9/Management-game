@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cinder Reach</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="view"></canvas>
+      <div class="vignette"></div>
+
+      <header id="topbar">
+        <div class="brand">
+          <span class="brand-mark"></span>
+          <div>
+            <div class="brand-name">CINDER REACH</div>
+            <div class="brand-sub">Frontier Outpost</div>
+          </div>
+        </div>
+        <div class="stat"><span class="label">Credits</span><span id="credits" class="value amber">0</span></div>
+        <div class="stat"><span class="label">Time</span><span id="clock" class="value">Day 1 00:00</span></div>
+        <div id="speeds" class="speeds">
+          <button data-speed="0" title="Pause (Space)">&#10074;&#10074;</button>
+          <button data-speed="1" title="1x (1)">1&times;</button>
+          <button data-speed="2" title="2x (2)">2&times;</button>
+          <button data-speed="5" title="5x (3)">5&times;</button>
+          <button data-speed="10" title="10x (4)">10&times;</button>
+        </div>
+      </header>
+
+      <aside id="left" class="panel">
+        <h3>Warehouse</h3>
+        <div id="stock"></div>
+        <h3>Docking Bays</h3>
+        <div id="bays"></div>
+        <h3>Traffic</h3>
+        <div id="traffic"></div>
+      </aside>
+
+      <aside id="log" class="panel">
+        <h3>Station Log</h3>
+        <ul id="log-list"></ul>
+      </aside>
+
+      <aside id="ship" class="panel hidden"></aside>
+
+      <div id="hint">Drag to pan &middot; Scroll to zoom &middot; Click a ship &middot; Space to pause</div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

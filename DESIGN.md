@@ -51,3 +51,8 @@ Planning is complete at the headline level. Suggested build order:
 3. M3: Modular building, policies, P&L.
 4. M4: Own fleet, slots and refits, wear and repair.
 5. M5: Exploration, blueprint research, campaign layer, difficulty settings.
+
+## Progress
+- **M1 done:** visual loop of NPC ships docking and trading, amber/teal vector look, pan/zoom, HUD, tests.
+  Known simplifications: one fixed dock fee, no collision avoidance between ships, the economy is a placeholder
+  (free ore-to-fuel refinery makes credits inflate quickly; to be rebalanced in M2).
